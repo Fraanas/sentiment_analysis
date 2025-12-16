@@ -1,1 +1,7 @@
 # sentiment_analysis
+
+**How to set up a project**:
+python3 -m venv .venv
+pip install --upgrade pip
+pip install -r requirements.txt
+kaggle datasets download -d jp797498e/twitter-entity-sentiment-analysis -p data --unzip
