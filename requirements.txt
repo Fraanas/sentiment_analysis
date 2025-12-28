@@ -1,1 +1,11 @@
 kaggle
+wordcloud
+corpus
+pandas
+numpy
+transformers
+datasets
+evaluate
+accelerate
+nltk
+scikit-learn
