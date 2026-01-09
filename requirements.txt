@@ -9,3 +9,9 @@ evaluate
 accelerate
 nltk
 scikit-learn
+evalml
+torch 
+torchvision
+transformers
+mlflow
+evaluate
