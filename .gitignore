@@ -1,1 +1,7 @@
-/data
+data/
+mlflow/
+mlruns/
+results/
+*.yaml
+venv/
+models/
