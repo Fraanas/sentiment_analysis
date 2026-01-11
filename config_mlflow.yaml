@@ -1,0 +1,13 @@
+# mlflow_config.yaml
+mlflow:
+  experiment_name: "Twitter_Sentiment_Analysis"
+  tracking_uri: "mlruns" # lokalny folder na logi
+  flatten_params: true    # odpowiednik MLFLOW_FLATTEN_PARAMS
+  
+logging:
+  log_models: true
+  log_datasets: true
+  
+metadata:
+  project_phase: "Transformer_Fine_Tuning"
+  author: "User"
