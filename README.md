@@ -2,7 +2,7 @@
 
 ## How to set up a project:
 
-python3 -m venv .venv
+python3.10.19 -m venv .venv
 
 pip install --upgrade pip
 
