@@ -4,3 +4,5 @@ mlruns/
 results/
 venv/
 models/
+.DS_Store
+__pycache__/
