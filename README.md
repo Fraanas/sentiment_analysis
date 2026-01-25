@@ -8,7 +8,7 @@ pip install --upgrade pip
 
 pip install -r requirements.txt
 
-.venv/bin/activate
+source .venv/bin/activate
 
 kaggle datasets download -d jp797498e/twitter-entity-sentiment-analysis -p data --unzip
 
